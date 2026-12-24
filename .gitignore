@@ -1,0 +1,7 @@
+screenshots/
+OBS_*.png
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
